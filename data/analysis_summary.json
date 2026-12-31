@@ -1,0 +1,1261 @@
+{
+  "data_quality": {
+    "raw_rows": 7043,
+    "clean_rows": 7043,
+    "duplicates_removed": 0,
+    "blank_total_charges_fixed": 11,
+    "imputed_value": 0.0,
+    "senior_citizen_standardized": true
+  },
+  "kpis": {
+    "total_customers": 7043,
+    "churned_customers": 1869,
+    "retained_customers": 5174,
+    "churn_rate_pct": 26.54,
+    "retention_rate_pct": 73.46,
+    "total_mrr": 456116.6,
+    "churned_mrr": 139130.85,
+    "retained_mrr": 316985.75,
+    "churned_arr": 1669570.2,
+    "mrr_churn_rate_pct": 30.5,
+    "avg_tenure_all": 32.4,
+    "avg_tenure_churned": 18.0,
+    "avg_tenure_retained": 37.6,
+    "med_tenure_churned": 10.0,
+    "med_tenure_retained": 38.0,
+    "arpu_all": 64.76,
+    "arpu_churned": 74.44,
+    "arpu_retained": 61.27,
+    "avg_clv_all": 2279.73,
+    "avg_clv_churned": 1531.8,
+    "avg_clv_retained": 2549.91,
+    "total_revenue_collected": 16056168.7,
+    "model_accuracy_pct": 79.77,
+    "model_auc": 0.841,
+    "p_tenure": 2.419635517951866e-208,
+    "p_monthly": 3.311627651988585e-54
+  },
+  "tenure_cohorts": [
+    {
+      "Tenure Cohort": "0\u20136m",
+      "customers": 1481,
+      "churned": 784,
+      "mrr": 81067.95,
+      "churned_mrr": 49896.1,
+      "avg_tenure": 2.51,
+      "avg_monthly": 54.74,
+      "avg_clv": 142.57,
+      "retained": 697,
+      "churn_rate_pct": 52.94,
+      "retention_rate_pct": 47.06,
+      "customer_share_pct": 21.03,
+      "churn_share_pct": 41.95
+    },
+    {
+      "Tenure Cohort": "7\u201312m",
+      "customers": 705,
+      "churned": 253,
+      "mrr": 41561.8,
+      "churned_mrr": 19058.15,
+      "avg_tenure": 9.4,
+      "avg_monthly": 58.95,
+      "avg_clv": 553.91,
+      "retained": 452,
+      "churn_rate_pct": 35.89,
+      "retention_rate_pct": 64.11,
+      "customer_share_pct": 10.01,
+      "churn_share_pct": 13.54
+    },
+    {
+      "Tenure Cohort": "13\u201324m",
+      "customers": 1024,
+      "churned": 294,
+      "mrr": 62829.85,
+      "churned_mrr": 23081.65,
+      "avg_tenure": 18.35,
+      "avg_monthly": 61.36,
+      "avg_clv": 1126.26,
+      "retained": 730,
+      "churn_rate_pct": 28.71,
+      "retention_rate_pct": 71.29,
+      "customer_share_pct": 14.54,
+      "churn_share_pct": 15.73
+    },
+    {
+      "Tenure Cohort": "25\u201348m",
+      "customers": 1594,
+      "churned": 325,
+      "mrr": 105093.3,
+      "churned_mrr": 27462.5,
+      "avg_tenure": 36.19,
+      "avg_monthly": 65.93,
+      "avg_clv": 2390.45,
+      "retained": 1269,
+      "churn_rate_pct": 20.39,
+      "retention_rate_pct": 79.61,
+      "customer_share_pct": 22.63,
+      "churn_share_pct": 17.39
+    },
+    {
+      "Tenure Cohort": "49\u201372m",
+      "customers": 2239,
+      "churned": 213,
+      "mrr": 165563.7,
+      "churned_mrr": 19632.45,
+      "avg_tenure": 63.05,
+      "avg_monthly": 73.95,
+      "avg_clv": 4685.51,
+      "retained": 2026,
+      "churn_rate_pct": 9.51,
+      "retention_rate_pct": 90.49,
+      "customer_share_pct": 31.79,
+      "churn_share_pct": 11.4
+    }
+  ],
+  "contracts": [
+    {
+      "Contract": "Month-to-month",
+      "customers": 3875,
+      "churned": 1655,
+      "mrr": 257294.15,
+      "churned_mrr": 120847.1,
+      "avg_tenure": 18.04,
+      "avg_monthly": 66.4,
+      "avg_clv": 1369.25,
+      "retained": 2220,
+      "churn_rate_pct": 42.71,
+      "retention_rate_pct": 57.29,
+      "customer_share_pct": 55.02,
+      "churn_share_pct": 88.55
+    },
+    {
+      "Contract": "One year",
+      "customers": 1473,
+      "churned": 166,
+      "mrr": 95816.6,
+      "churned_mrr": 14118.45,
+      "avg_tenure": 42.04,
+      "avg_monthly": 65.05,
+      "avg_clv": 3032.62,
+      "retained": 1307,
+      "churn_rate_pct": 11.27,
+      "retention_rate_pct": 88.73,
+      "customer_share_pct": 20.91,
+      "churn_share_pct": 8.88
+    },
+    {
+      "Contract": "Two year",
+      "customers": 1695,
+      "churned": 48,
+      "mrr": 103005.85,
+      "churned_mrr": 4165.3,
+      "avg_tenure": 56.74,
+      "avg_monthly": 60.77,
+      "avg_clv": 3706.93,
+      "retained": 1647,
+      "churn_rate_pct": 2.83,
+      "retention_rate_pct": 97.17,
+      "customer_share_pct": 24.07,
+      "churn_share_pct": 2.57
+    }
+  ],
+  "internet": [
+    {
+      "InternetService": "Fiber optic",
+      "customers": 3096,
+      "churned": 1297,
+      "mrr": 283284.4,
+      "churned_mrr": 114300.05,
+      "avg_tenure": 32.92,
+      "avg_monthly": 91.5,
+      "avg_clv": 3205.3,
+      "retained": 1799,
+      "churn_rate_pct": 41.89,
+      "retention_rate_pct": 58.11,
+      "customer_share_pct": 43.96,
+      "churn_share_pct": 69.4
+    },
+    {
+      "InternetService": "DSL",
+      "customers": 2421,
+      "churned": 459,
+      "mrr": 140665.35,
+      "churned_mrr": 22529.2,
+      "avg_tenure": 32.82,
+      "avg_monthly": 58.1,
+      "avg_clv": 2115.41,
+      "retained": 1962,
+      "churn_rate_pct": 18.96,
+      "retention_rate_pct": 81.04,
+      "customer_share_pct": 34.37,
+      "churn_share_pct": 24.56
+    },
+    {
+      "InternetService": "No",
+      "customers": 1526,
+      "churned": 113,
+      "mrr": 32166.85,
+      "churned_mrr": 2301.6,
+      "avg_tenure": 30.55,
+      "avg_monthly": 21.08,
+      "avg_clv": 662.6,
+      "retained": 1413,
+      "churn_rate_pct": 7.4,
+      "retention_rate_pct": 92.6,
+      "customer_share_pct": 21.67,
+      "churn_share_pct": 6.05
+    }
+  ],
+  "payment": [
+    {
+      "PaymentMethod": "Electronic check",
+      "customers": 2365,
+      "churned": 1071,
+      "mrr": 180345.0,
+      "churned_mrr": 84288.75,
+      "avg_tenure": 25.17,
+      "avg_monthly": 76.26,
+      "avg_clv": 2090.87,
+      "retained": 1294,
+      "churn_rate_pct": 45.29,
+      "retention_rate_pct": 54.71,
+      "customer_share_pct": 33.58,
+      "churn_share_pct": 57.3
+    },
+    {
+      "PaymentMethod": "Mailed check",
+      "customers": 1612,
+      "churned": 308,
+      "mrr": 70794.3,
+      "churned_mrr": 16803.6,
+      "avg_tenure": 21.83,
+      "avg_monthly": 43.92,
+      "avg_clv": 1049.25,
+      "retained": 1304,
+      "churn_rate_pct": 19.11,
+      "retention_rate_pct": 80.89,
+      "customer_share_pct": 22.89,
+      "churn_share_pct": 16.48
+    },
+    {
+      "PaymentMethod": "Bank transfer (automatic)",
+      "customers": 1544,
+      "churned": 258,
+      "mrr": 103745.45,
+      "churned_mrr": 20091.9,
+      "avg_tenure": 43.66,
+      "avg_monthly": 67.19,
+      "avg_clv": 3075.31,
+      "retained": 1286,
+      "churn_rate_pct": 16.71,
+      "retention_rate_pct": 83.29,
+      "customer_share_pct": 21.92,
+      "churn_share_pct": 13.8
+    },
+    {
+      "PaymentMethod": "Credit card (automatic)",
+      "customers": 1522,
+      "churned": 232,
+      "mrr": 101231.85,
+      "churned_mrr": 17946.6,
+      "avg_tenure": 43.27,
+      "avg_monthly": 66.51,
+      "avg_clv": 3069.38,
+      "retained": 1290,
+      "churn_rate_pct": 15.24,
+      "retention_rate_pct": 84.76,
+      "customer_share_pct": 21.61,
+      "churn_share_pct": 12.41
+    }
+  ],
+  "charge_tiers": [
+    {
+      "Monthly Charge Tier": "<$35 (Basic)",
+      "customers": 1735,
+      "churned": 189,
+      "mrr": 38217.15,
+      "churned_mrr": 4458.05,
+      "avg_tenure": 28.67,
+      "avg_monthly": 22.03,
+      "avg_clv": 637.04,
+      "retained": 1546,
+      "churn_rate_pct": 10.89,
+      "retention_rate_pct": 89.11,
+      "customer_share_pct": 24.63,
+      "churn_share_pct": 10.11
+    },
+    {
+      "Monthly Charge Tier": "$35\u2013$70 (Mid)",
+      "customers": 1725,
+      "churned": 413,
+      "mrr": 94597.15,
+      "churned_mrr": 22181.8,
+      "avg_tenure": 26.87,
+      "avg_monthly": 54.84,
+      "avg_clv": 1504.37,
+      "retained": 1312,
+      "churn_rate_pct": 23.94,
+      "retention_rate_pct": 76.06,
+      "customer_share_pct": 24.49,
+      "churn_share_pct": 22.1
+    },
+    {
+      "Monthly Charge Tier": "$70\u2013$95 (High)",
+      "customers": 2288,
+      "churned": 849,
+      "mrr": 188750.95,
+      "churned_mrr": 69824.9,
+      "avg_tenure": 30.51,
+      "avg_monthly": 82.5,
+      "avg_clv": 2547.9,
+      "retained": 1439,
+      "churn_rate_pct": 37.11,
+      "retention_rate_pct": 62.89,
+      "customer_share_pct": 32.49,
+      "churn_share_pct": 45.43
+    },
+    {
+      "Monthly Charge Tier": "$95+ (Premium)",
+      "customers": 1295,
+      "churned": 418,
+      "mrr": 134551.35,
+      "churned_mrr": 42666.1,
+      "avg_tenure": 47.94,
+      "avg_monthly": 103.9,
+      "avg_clv": 5039.59,
+      "retained": 877,
+      "churn_rate_pct": 32.28,
+      "retention_rate_pct": 67.72,
+      "customer_share_pct": 18.39,
+      "churn_share_pct": 22.36
+    }
+  ],
+  "risk_tiers": [
+    {
+      "Risk Tier": "Critical Risk",
+      "customers": 1994,
+      "churned": 1024,
+      "mrr": 116086.5,
+      "churned_mrr": 68301.45,
+      "avg_tenure": 4.47,
+      "avg_monthly": 58.22,
+      "avg_clv": 276.69,
+      "retained": 970,
+      "churn_rate_pct": 51.35,
+      "retention_rate_pct": 48.65,
+      "customer_share_pct": 28.31,
+      "churn_share_pct": 54.79
+    },
+    {
+      "Risk Tier": "Elevated Risk",
+      "customers": 2396,
+      "churned": 708,
+      "mrr": 182822.1,
+      "churned_mrr": 59518.8,
+      "avg_tenure": 36.42,
+      "avg_monthly": 76.3,
+      "avg_clv": 2911.97,
+      "retained": 1688,
+      "churn_rate_pct": 29.55,
+      "retention_rate_pct": 70.45,
+      "customer_share_pct": 34.02,
+      "churn_share_pct": 37.88
+    },
+    {
+      "Risk Tier": "Low Risk (Contracted)",
+      "customers": 2653,
+      "churned": 137,
+      "mrr": 157208.0,
+      "churned_mrr": 11310.6,
+      "avg_tenure": 49.68,
+      "avg_monthly": 59.26,
+      "avg_clv": 3214.23,
+      "retained": 2516,
+      "churn_rate_pct": 5.16,
+      "retention_rate_pct": 94.84,
+      "customer_share_pct": 37.67,
+      "churn_share_pct": 7.33
+    }
+  ],
+  "protection_addons": [
+    {
+      "Protection_Addons": 0,
+      "customers": 2793,
+      "churned": 831,
+      "mrr": 118037.5,
+      "churned_mrr": 53107.65,
+      "avg_tenure": 22.5,
+      "avg_monthly": 42.26,
+      "avg_clv": 782.6,
+      "retained": 1962,
+      "churn_rate_pct": 29.75,
+      "retention_rate_pct": 70.25,
+      "customer_share_pct": 39.66,
+      "churn_share_pct": 44.46
+    },
+    {
+      "Protection_Addons": 1,
+      "customers": 1467,
+      "churned": 570,
+      "mrr": 108228.65,
+      "churned_mrr": 44465.15,
+      "avg_tenure": 24.78,
+      "avg_monthly": 73.78,
+      "avg_clv": 1929.58,
+      "retained": 897,
+      "churn_rate_pct": 38.85,
+      "retention_rate_pct": 61.15,
+      "customer_share_pct": 20.83,
+      "churn_share_pct": 30.5
+    },
+    {
+      "Protection_Addons": 2,
+      "customers": 1372,
+      "churned": 326,
+      "mrr": 109181.4,
+      "churned_mrr": 28377.7,
+      "avg_tenure": 38.45,
+      "avg_monthly": 79.58,
+      "avg_clv": 3183.82,
+      "retained": 1046,
+      "churn_rate_pct": 23.76,
+      "retention_rate_pct": 76.24,
+      "customer_share_pct": 19.48,
+      "churn_share_pct": 17.44
+    },
+    {
+      "Protection_Addons": 3,
+      "customers": 941,
+      "churned": 117,
+      "mrr": 77937.35,
+      "churned_mrr": 10723.6,
+      "avg_tenure": 50.09,
+      "avg_monthly": 82.82,
+      "avg_clv": 4259.68,
+      "retained": 824,
+      "churn_rate_pct": 12.43,
+      "retention_rate_pct": 87.57,
+      "customer_share_pct": 13.36,
+      "churn_share_pct": 6.26
+    },
+    {
+      "Protection_Addons": 4,
+      "customers": 470,
+      "churned": 25,
+      "mrr": 42731.7,
+      "churned_mrr": 2456.75,
+      "avg_tenure": 61.49,
+      "avg_monthly": 90.92,
+      "avg_clv": 5666.19,
+      "retained": 445,
+      "churn_rate_pct": 5.32,
+      "retention_rate_pct": 94.68,
+      "customer_share_pct": 6.67,
+      "churn_share_pct": 1.34
+    }
+  ],
+  "senior": [
+    {
+      "SeniorCitizen": "No",
+      "customers": 5901,
+      "churned": 1393,
+      "mrr": 364961.75,
+      "churned_mrr": 100711.25,
+      "avg_tenure": 32.19,
+      "avg_monthly": 61.85,
+      "avg_clv": 2177.02,
+      "retained": 4508,
+      "churn_rate_pct": 23.61,
+      "retention_rate_pct": 76.39,
+      "customer_share_pct": 83.79,
+      "churn_share_pct": 74.53
+    },
+    {
+      "SeniorCitizen": "Yes",
+      "customers": 1142,
+      "churned": 476,
+      "mrr": 91154.85,
+      "churned_mrr": 38419.6,
+      "avg_tenure": 33.3,
+      "avg_monthly": 79.82,
+      "avg_clv": 2810.47,
+      "retained": 666,
+      "churn_rate_pct": 41.68,
+      "retention_rate_pct": 58.32,
+      "customer_share_pct": 16.21,
+      "churn_share_pct": 25.47
+    }
+  ],
+  "partner": [
+    {
+      "Partner": "No",
+      "customers": 3641,
+      "churned": 1200,
+      "mrr": 225541.75,
+      "churned_mrr": 85741.15,
+      "avg_tenure": 23.36,
+      "avg_monthly": 61.95,
+      "avg_clv": 1584.09,
+      "retained": 2441,
+      "churn_rate_pct": 32.96,
+      "retention_rate_pct": 67.04,
+      "customer_share_pct": 51.7,
+      "churn_share_pct": 64.21
+    },
+    {
+      "Partner": "Yes",
+      "customers": 3402,
+      "churned": 669,
+      "mrr": 230574.85,
+      "churned_mrr": 53389.7,
+      "avg_tenure": 42.02,
+      "avg_monthly": 67.78,
+      "avg_clv": 3024.25,
+      "retained": 2733,
+      "churn_rate_pct": 19.66,
+      "retention_rate_pct": 80.34,
+      "customer_share_pct": 48.3,
+      "churn_share_pct": 35.79
+    }
+  ],
+  "dependents": [
+    {
+      "Dependents": "No",
+      "customers": 4933,
+      "churned": 1543,
+      "mrr": 330524.85,
+      "churned_mrr": 115376.5,
+      "avg_tenure": 29.81,
+      "avg_monthly": 67.0,
+      "avg_clv": 2187.71,
+      "retained": 3390,
+      "churn_rate_pct": 31.28,
+      "retention_rate_pct": 68.72,
+      "customer_share_pct": 70.04,
+      "churn_share_pct": 82.56
+    },
+    {
+      "Dependents": "Yes",
+      "customers": 2110,
+      "churned": 326,
+      "mrr": 125591.75,
+      "churned_mrr": 23754.35,
+      "avg_tenure": 38.37,
+      "avg_monthly": 59.52,
+      "avg_clv": 2494.88,
+      "retained": 1784,
+      "churn_rate_pct": 15.45,
+      "retention_rate_pct": 84.55,
+      "customer_share_pct": 29.96,
+      "churn_share_pct": 17.44
+    }
+  ],
+  "paperless": [
+    {
+      "PaperlessBilling": "No",
+      "customers": 2872,
+      "churned": 469,
+      "mrr": 149323.8,
+      "churned_mrr": 29620.85,
+      "avg_tenure": 32.19,
+      "avg_monthly": 51.99,
+      "avg_clv": 1846.58,
+      "retained": 2403,
+      "churn_rate_pct": 16.33,
+      "retention_rate_pct": 83.67,
+      "customer_share_pct": 40.78,
+      "churn_share_pct": 25.09
+    },
+    {
+      "PaperlessBilling": "Yes",
+      "customers": 4171,
+      "churned": 1400,
+      "mrr": 306792.8,
+      "churned_mrr": 109510.0,
+      "avg_tenure": 32.5,
+      "avg_monthly": 73.55,
+      "avg_clv": 2577.99,
+      "retained": 2771,
+      "churn_rate_pct": 33.57,
+      "retention_rate_pct": 66.43,
+      "customer_share_pct": 59.22,
+      "churn_share_pct": 74.91
+    }
+  ],
+  "tech_support": [
+    {
+      "TechSupport": "No",
+      "customers": 3473,
+      "churned": 1446,
+      "mrr": 259039.55,
+      "churned_mrr": 110709.8,
+      "avg_tenure": 25.84,
+      "avg_monthly": 74.59,
+      "avg_clv": 2089.28,
+      "retained": 2027,
+      "churn_rate_pct": 41.64,
+      "retention_rate_pct": 58.36,
+      "customer_share_pct": 49.31,
+      "churn_share_pct": 77.37
+    },
+    {
+      "TechSupport": "Yes",
+      "customers": 2044,
+      "churned": 310,
+      "mrr": 164910.2,
+      "churned_mrr": 26119.45,
+      "avg_tenure": 44.82,
+      "avg_monthly": 80.68,
+      "avg_clv": 3810.64,
+      "retained": 1734,
+      "churn_rate_pct": 15.17,
+      "retention_rate_pct": 84.83,
+      "customer_share_pct": 29.02,
+      "churn_share_pct": 16.59
+    },
+    {
+      "TechSupport": "No internet service",
+      "customers": 1526,
+      "churned": 113,
+      "mrr": 32166.85,
+      "churned_mrr": 2301.6,
+      "avg_tenure": 30.55,
+      "avg_monthly": 21.08,
+      "avg_clv": 662.6,
+      "retained": 1413,
+      "churn_rate_pct": 7.4,
+      "retention_rate_pct": 92.6,
+      "customer_share_pct": 21.67,
+      "churn_share_pct": 6.05
+    }
+  ],
+  "online_security": [
+    {
+      "OnlineSecurity": "No",
+      "customers": 3498,
+      "churned": 1461,
+      "mrr": 264774.35,
+      "churned_mrr": 112762.75,
+      "avg_tenure": 25.85,
+      "avg_monthly": 75.69,
+      "avg_clv": 2135.67,
+      "retained": 2037,
+      "churn_rate_pct": 41.77,
+      "retention_rate_pct": 58.23,
+      "customer_share_pct": 49.67,
+      "churn_share_pct": 78.17
+    },
+    {
+      "OnlineSecurity": "Yes",
+      "customers": 2019,
+      "churned": 295,
+      "mrr": 159175.4,
+      "churned_mrr": 24066.5,
+      "avg_tenure": 45.05,
+      "avg_monthly": 78.84,
+      "avg_clv": 3751.59,
+      "retained": 1724,
+      "churn_rate_pct": 14.61,
+      "retention_rate_pct": 85.39,
+      "customer_share_pct": 28.67,
+      "churn_share_pct": 15.78
+    },
+    {
+      "OnlineSecurity": "No internet service",
+      "customers": 1526,
+      "churned": 113,
+      "mrr": 32166.85,
+      "churned_mrr": 2301.6,
+      "avg_tenure": 30.55,
+      "avg_monthly": 21.08,
+      "avg_clv": 662.6,
+      "retained": 1413,
+      "churn_rate_pct": 7.4,
+      "retention_rate_pct": 92.6,
+      "customer_share_pct": 21.67,
+      "churn_share_pct": 6.05
+    }
+  ],
+  "contract_tenure_matrix": [
+    {
+      "Contract": "Month-to-month",
+      "Tenure Cohort": "0\u20136m",
+      "customers": 1413,
+      "churned": 780,
+      "mrr": 78954.4,
+      "churn_rate_pct": 55.2
+    },
+    {
+      "Contract": "Month-to-month",
+      "Tenure Cohort": "13\u201324m",
+      "customers": 737,
+      "churned": 278,
+      "mrr": 51081.15,
+      "churn_rate_pct": 37.72
+    },
+    {
+      "Contract": "Month-to-month",
+      "Tenure Cohort": "25\u201348m",
+      "customers": 802,
+      "churned": 264,
+      "mrr": 60904.05,
+      "churn_rate_pct": 32.92
+    },
+    {
+      "Contract": "Month-to-month",
+      "Tenure Cohort": "49\u201372m",
+      "customers": 342,
+      "churned": 89,
+      "mrr": 29222.45,
+      "churn_rate_pct": 26.02
+    },
+    {
+      "Contract": "Month-to-month",
+      "Tenure Cohort": "7\u201312m",
+      "customers": 581,
+      "churned": 244,
+      "mrr": 37132.1,
+      "churn_rate_pct": 42.0
+    },
+    {
+      "Contract": "One year",
+      "Tenure Cohort": "0\u20136m",
+      "customers": 39,
+      "churned": 4,
+      "mrr": 1066.75,
+      "churn_rate_pct": 10.26
+    },
+    {
+      "Contract": "One year",
+      "Tenure Cohort": "13\u201324m",
+      "customers": 197,
+      "churned": 16,
+      "mrr": 8841.1,
+      "churn_rate_pct": 8.12
+    },
+    {
+      "Contract": "One year",
+      "Tenure Cohort": "25\u201348m",
+      "customers": 518,
+      "churned": 55,
+      "mrr": 32093.3,
+      "churn_rate_pct": 10.62
+    },
+    {
+      "Contract": "One year",
+      "Tenure Cohort": "49\u201372m",
+      "customers": 634,
+      "churned": 82,
+      "mrr": 50443.3,
+      "churn_rate_pct": 12.93
+    },
+    {
+      "Contract": "One year",
+      "Tenure Cohort": "7\u201312m",
+      "customers": 85,
+      "churned": 9,
+      "mrr": 3372.15,
+      "churn_rate_pct": 10.59
+    },
+    {
+      "Contract": "Two year",
+      "Tenure Cohort": "0\u20136m",
+      "customers": 29,
+      "churned": 0,
+      "mrr": 1046.8,
+      "churn_rate_pct": 0.0
+    },
+    {
+      "Contract": "Two year",
+      "Tenure Cohort": "13\u201324m",
+      "customers": 90,
+      "churned": 0,
+      "mrr": 2907.6,
+      "churn_rate_pct": 0.0
+    },
+    {
+      "Contract": "Two year",
+      "Tenure Cohort": "25\u201348m",
+      "customers": 274,
+      "churned": 6,
+      "mrr": 12095.95,
+      "churn_rate_pct": 2.19
+    },
+    {
+      "Contract": "Two year",
+      "Tenure Cohort": "49\u201372m",
+      "customers": 1263,
+      "churned": 42,
+      "mrr": 85897.95,
+      "churn_rate_pct": 3.33
+    },
+    {
+      "Contract": "Two year",
+      "Tenure Cohort": "7\u201312m",
+      "customers": 39,
+      "churned": 0,
+      "mrr": 1057.55,
+      "churn_rate_pct": 0.0
+    }
+  ],
+  "retention_curve": [
+    {
+      "month": 1,
+      "survival_pct": 94.45,
+      "churned_at_month": 380
+    },
+    {
+      "month": 2,
+      "survival_pct": 89.39,
+      "churned_at_month": 123
+    },
+    {
+      "month": 3,
+      "survival_pct": 86.43,
+      "churned_at_month": 94
+    },
+    {
+      "month": 4,
+      "survival_pct": 83.74,
+      "churned_at_month": 83
+    },
+    {
+      "month": 5,
+      "survival_pct": 81.51,
+      "churned_at_month": 64
+    },
+    {
+      "month": 6,
+      "survival_pct": 79.97,
+      "churned_at_month": 40
+    },
+    {
+      "month": 7,
+      "survival_pct": 78.25,
+      "churned_at_month": 51
+    },
+    {
+      "month": 8,
+      "survival_pct": 76.52,
+      "churned_at_month": 42
+    },
+    {
+      "month": 9,
+      "survival_pct": 74.71,
+      "churned_at_month": 46
+    },
+    {
+      "month": 10,
+      "survival_pct": 73.04,
+      "churned_at_month": 45
+    },
+    {
+      "month": 11,
+      "survival_pct": 71.59,
+      "churned_at_month": 31
+    },
+    {
+      "month": 12,
+      "survival_pct": 70.08,
+      "churned_at_month": 38
+    },
+    {
+      "month": 13,
+      "survival_pct": 68.42,
+      "churned_at_month": 38
+    },
+    {
+      "month": 14,
+      "survival_pct": 67.07,
+      "churned_at_month": 24
+    },
+    {
+      "month": 15,
+      "survival_pct": 65.81,
+      "churned_at_month": 37
+    },
+    {
+      "month": 16,
+      "survival_pct": 64.53,
+      "churned_at_month": 28
+    },
+    {
+      "month": 17,
+      "survival_pct": 63.42,
+      "churned_at_month": 26
+    },
+    {
+      "month": 18,
+      "survival_pct": 62.22,
+      "churned_at_month": 24
+    },
+    {
+      "month": 19,
+      "survival_pct": 60.91,
+      "churned_at_month": 19
+    },
+    {
+      "month": 20,
+      "survival_pct": 59.89,
+      "churned_at_month": 18
+    },
+    {
+      "month": 21,
+      "survival_pct": 58.9,
+      "churned_at_month": 17
+    },
+    {
+      "month": 22,
+      "survival_pct": 57.86,
+      "churned_at_month": 27
+    },
+    {
+      "month": 23,
+      "survival_pct": 56.78,
+      "churned_at_month": 13
+    },
+    {
+      "month": 24,
+      "survival_pct": 55.43,
+      "churned_at_month": 23
+    },
+    {
+      "month": 25,
+      "survival_pct": 54.1,
+      "churned_at_month": 23
+    },
+    {
+      "month": 26,
+      "survival_pct": 53.09,
+      "churned_at_month": 15
+    },
+    {
+      "month": 27,
+      "survival_pct": 51.99,
+      "churned_at_month": 13
+    },
+    {
+      "month": 28,
+      "survival_pct": 50.99,
+      "churned_at_month": 12
+    },
+    {
+      "month": 29,
+      "survival_pct": 50.13,
+      "churned_at_month": 15
+    },
+    {
+      "month": 30,
+      "survival_pct": 49.1,
+      "churned_at_month": 16
+    },
+    {
+      "month": 31,
+      "survival_pct": 48.08,
+      "churned_at_month": 16
+    },
+    {
+      "month": 32,
+      "survival_pct": 47.11,
+      "churned_at_month": 19
+    },
+    {
+      "month": 33,
+      "survival_pct": 46.2,
+      "churned_at_month": 14
+    },
+    {
+      "month": 34,
+      "survival_pct": 45.32,
+      "churned_at_month": 12
+    },
+    {
+      "month": 35,
+      "survival_pct": 44.36,
+      "churned_at_month": 15
+    },
+    {
+      "month": 36,
+      "survival_pct": 43.18,
+      "churned_at_month": 10
+    },
+    {
+      "month": 37,
+      "survival_pct": 42.4,
+      "churned_at_month": 15
+    },
+    {
+      "month": 38,
+      "survival_pct": 41.5,
+      "churned_at_month": 13
+    },
+    {
+      "month": 39,
+      "survival_pct": 40.65,
+      "churned_at_month": 14
+    },
+    {
+      "month": 40,
+      "survival_pct": 39.87,
+      "churned_at_month": 13
+    },
+    {
+      "month": 41,
+      "survival_pct": 38.95,
+      "churned_at_month": 14
+    },
+    {
+      "month": 42,
+      "survival_pct": 37.95,
+      "churned_at_month": 14
+    },
+    {
+      "month": 43,
+      "survival_pct": 37.02,
+      "churned_at_month": 15
+    },
+    {
+      "month": 44,
+      "survival_pct": 36.22,
+      "churned_at_month": 6
+    },
+    {
+      "month": 45,
+      "survival_pct": 35.5,
+      "churned_at_month": 6
+    },
+    {
+      "month": 46,
+      "survival_pct": 34.54,
+      "churned_at_month": 12
+    },
+    {
+      "month": 47,
+      "survival_pct": 33.47,
+      "churned_at_month": 14
+    },
+    {
+      "month": 48,
+      "survival_pct": 32.57,
+      "churned_at_month": 9
+    },
+    {
+      "month": 49,
+      "survival_pct": 31.58,
+      "churned_at_month": 15
+    },
+    {
+      "month": 50,
+      "survival_pct": 30.71,
+      "churned_at_month": 10
+    },
+    {
+      "month": 51,
+      "survival_pct": 29.77,
+      "churned_at_month": 8
+    },
+    {
+      "month": 52,
+      "survival_pct": 28.81,
+      "churned_at_month": 8
+    },
+    {
+      "month": 53,
+      "survival_pct": 27.59,
+      "churned_at_month": 14
+    },
+    {
+      "month": 54,
+      "survival_pct": 26.61,
+      "churned_at_month": 13
+    },
+    {
+      "month": 55,
+      "survival_pct": 25.7,
+      "churned_at_month": 9
+    },
+    {
+      "month": 56,
+      "survival_pct": 24.78,
+      "churned_at_month": 10
+    },
+    {
+      "month": 57,
+      "survival_pct": 23.67,
+      "churned_at_month": 8
+    },
+    {
+      "month": 58,
+      "survival_pct": 22.7,
+      "churned_at_month": 11
+    },
+    {
+      "month": 59,
+      "survival_pct": 21.79,
+      "churned_at_month": 8
+    },
+    {
+      "month": 60,
+      "survival_pct": 20.97,
+      "churned_at_month": 6
+    },
+    {
+      "month": 61,
+      "survival_pct": 19.86,
+      "churned_at_month": 8
+    },
+    {
+      "month": 62,
+      "survival_pct": 18.83,
+      "churned_at_month": 5
+    },
+    {
+      "month": 63,
+      "survival_pct": 17.85,
+      "churned_at_month": 4
+    },
+    {
+      "month": 64,
+      "survival_pct": 16.83,
+      "churned_at_month": 4
+    },
+    {
+      "month": 65,
+      "survival_pct": 15.62,
+      "churned_at_month": 9
+    },
+    {
+      "month": 66,
+      "survival_pct": 14.48,
+      "churned_at_month": 13
+    },
+    {
+      "month": 67,
+      "survival_pct": 13.26,
+      "churned_at_month": 10
+    },
+    {
+      "month": 68,
+      "survival_pct": 11.88,
+      "churned_at_month": 9
+    },
+    {
+      "month": 69,
+      "survival_pct": 10.48,
+      "churned_at_month": 8
+    },
+    {
+      "month": 70,
+      "survival_pct": 9.09,
+      "churned_at_month": 11
+    },
+    {
+      "month": 71,
+      "survival_pct": 7.47,
+      "churned_at_month": 6
+    },
+    {
+      "month": 72,
+      "survival_pct": 5.05,
+      "churned_at_month": 6
+    }
+  ],
+  "drivers": [
+    {
+      "feature": "Month-to-Month Contract",
+      "coef": 0.732,
+      "odds_ratio": 2.08,
+      "direction": "Increases Churn"
+    },
+    {
+      "feature": "Two-Year Contract",
+      "coef": -0.705,
+      "odds_ratio": 0.49,
+      "direction": "Improves Retention"
+    },
+    {
+      "feature": "Monthly Charges (per $25)",
+      "coef": 0.52,
+      "odds_ratio": 1.68,
+      "direction": "Increases Churn"
+    },
+    {
+      "feature": "Has Online Security",
+      "coef": -0.431,
+      "odds_ratio": 0.65,
+      "direction": "Improves Retention"
+    },
+    {
+      "feature": "Electronic Check Payment",
+      "coef": 0.426,
+      "odds_ratio": 1.53,
+      "direction": "Increases Churn"
+    },
+    {
+      "feature": "Tenure (per 12 months)",
+      "coef": -0.397,
+      "odds_ratio": 0.67,
+      "direction": "Improves Retention"
+    },
+    {
+      "feature": "Paperless Billing",
+      "coef": 0.395,
+      "odds_ratio": 1.48,
+      "direction": "Increases Churn"
+    },
+    {
+      "feature": "Has Tech Support",
+      "coef": -0.393,
+      "odds_ratio": 0.68,
+      "direction": "Improves Retention"
+    },
+    {
+      "feature": "Senior Citizen",
+      "coef": 0.268,
+      "odds_ratio": 1.31,
+      "direction": "Increases Churn"
+    },
+    {
+      "feature": "Fiber Optic Internet",
+      "coef": 0.263,
+      "odds_ratio": 1.3,
+      "direction": "Increases Churn"
+    },
+    {
+      "feature": "Has Dependents",
+      "coef": -0.191,
+      "odds_ratio": 0.83,
+      "direction": "Improves Retention"
+    }
+  ],
+  "simulation_scenarios": [
+    {
+      "conversion_pct": 10,
+      "converted_customers": 388,
+      "customers_saved": 122,
+      "mrr_saved": 8089.37,
+      "annual_arr_saved": 97072.44
+    },
+    {
+      "conversion_pct": 20,
+      "converted_customers": 775,
+      "customers_saved": 244,
+      "mrr_saved": 16178.74,
+      "annual_arr_saved": 194144.88
+    },
+    {
+      "conversion_pct": 30,
+      "converted_customers": 1162,
+      "customers_saved": 365,
+      "mrr_saved": 24268.11,
+      "annual_arr_saved": 291217.32
+    },
+    {
+      "conversion_pct": 40,
+      "converted_customers": 1550,
+      "customers_saved": 487,
+      "mrr_saved": 32357.48,
+      "annual_arr_saved": 388289.76
+    }
+  ]
+}
